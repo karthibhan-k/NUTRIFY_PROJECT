@@ -242,7 +242,7 @@ app.get("/users",middleware,AuthMiddleware,async(req,res)=>{
 mongoose.connect(process.env.MONGO_URL)
     .then(() => {
         console.log("Connected to DB");
-        const port = process.env.port || 3333;
+        const port = process.env.port || 3335;
         app.listen(port, () => {
             console.log(`Server is running on port ${port}`);
         });
